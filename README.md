@@ -10,4 +10,5 @@ of AI: I write the code, AI explains my mistakes.
 
 ## Esercizi / Exercises
 
-In arrivo / Coming soon
+- [`01_legge_di_ohm.py`](01_legge_di_ohm.py): corrente e potenza / current and power
+- [`02_arrotondamento.py`](02_arrotondamento.py): arrotondamento e milliampere / rounding and milliamps
